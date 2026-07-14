@@ -1,5 +1,5 @@
 import * as db from '../db.js';
-import { setTopBar, showBottomNav, escapeHtml, confirmDialog, el } from '../ui.js';
+import { setTopBar, showBottomNav, escapeHtml, confirmDialog, el, bulkBarHtml, setupBulkSelection } from '../ui.js';
 import { navigate } from '../router.js';
 
 export async function renderSetlistList(root) {
@@ -10,19 +10,20 @@ export async function renderSetlistList(root) {
   const bandName = Object.fromEntries(bands.map((b) => [b.id, b.name]));
 
   root.innerHTML = `
+    ${setlists.length ? bulkBarHtml() : ''}
     <div class="list">
       ${
         setlists
           .map(
             (sl) => `
         <div class="list-row" data-id="${sl.id}">
+          <input type="checkbox" class="row-checkbox" data-id="${sl.id}" aria-label="Selecionar ${escapeHtml(sl.name)}" />
           <div class="row-main">
             <div class="row-title">${escapeHtml(sl.name)}</div>
             <div class="row-sub">${escapeHtml(bandName[sl.bandId] || '—')}</div>
           </div>
           <div class="row-actions">
             <button class="icon-btn play-btn" aria-label="Iniciar apresentação">&#9654;</button>
-            <button class="icon-btn delete-btn" aria-label="Excluir setlist">&#128465;</button>
           </div>
         </div>`
           )
@@ -36,20 +37,19 @@ export async function renderSetlistList(root) {
 
   root.querySelectorAll('.list-row').forEach((rowEl) => {
     const id = Number(rowEl.dataset.id);
-    const sl = setlists.find((s) => s.id === id);
     rowEl.querySelector('.row-main').onclick = () => navigate(`/setlists/${id}`);
     rowEl.querySelector('.play-btn').onclick = (e) => {
       e.stopPropagation();
       navigate(`/performance/${id}`);
     };
-    rowEl.querySelector('.delete-btn').onclick = async (e) => {
-      e.stopPropagation();
-      const ok = await confirmDialog('Excluir setlist', `Tem certeza que deseja excluir "${sl.name}"?`);
-      if (ok) {
-        await db.deleteSetlist(id);
-        renderSetlistList(root);
-      }
-    };
+  });
+
+  setupBulkSelection(root, {
+    itemLabel: 'setlist',
+    onDeleteSelected: async (ids) => {
+      for (const id of ids) await db.deleteSetlist(id);
+      renderSetlistList(root);
+    }
   });
 }
 

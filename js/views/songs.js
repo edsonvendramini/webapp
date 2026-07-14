@@ -1,5 +1,5 @@
 import * as db from '../db.js';
-import { setTopBar, showBottomNav, escapeHtml, confirmDialog } from '../ui.js';
+import { setTopBar, showBottomNav, escapeHtml, confirmDialog, bulkBarHtml, setupBulkSelection } from '../ui.js';
 import { navigate } from '../router.js';
 
 export async function renderSongList(root) {
@@ -8,18 +8,17 @@ export async function renderSongList(root) {
 
   const songs = await db.getSongs();
   root.innerHTML = `
+    ${songs.length ? bulkBarHtml() : ''}
     <div class="list">
       ${
         songs
           .map(
             (s) => `
         <div class="list-row" data-id="${s.id}">
+          <input type="checkbox" class="row-checkbox" data-id="${s.id}" aria-label="Selecionar ${escapeHtml(s.nomeMusica)}" />
           <div class="row-main">
             <div class="row-title">${escapeHtml(s.nomeMusica)}</div>
             <div class="row-sub">${escapeHtml(s.interprete)} &bull; ${s.bpm} BPM</div>
-          </div>
-          <div class="row-actions">
-            <button class="icon-btn delete-btn" aria-label="Excluir música">&#128465;</button>
           </div>
         </div>`
           )
@@ -33,19 +32,15 @@ export async function renderSongList(root) {
 
   root.querySelectorAll('.list-row').forEach((rowEl) => {
     const id = Number(rowEl.dataset.id);
-    const song = songs.find((s) => s.id === id);
     rowEl.querySelector('.row-main').onclick = () => navigate(`/songs/${id}`);
-    rowEl.querySelector('.delete-btn').onclick = async (e) => {
-      e.stopPropagation();
-      const ok = await confirmDialog(
-        'Excluir música',
-        `Tem certeza que deseja excluir "${song.nomeMusica}"? Ela será removida de todos os setlists.`
-      );
-      if (ok) {
-        await db.deleteSong(id);
-        renderSongList(root);
-      }
-    };
+  });
+
+  setupBulkSelection(root, {
+    itemLabel: 'música',
+    onDeleteSelected: async (ids) => {
+      for (const id of ids) await db.deleteSong(id);
+      renderSongList(root);
+    }
   });
 }
 

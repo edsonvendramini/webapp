@@ -1,6 +1,6 @@
 import * as db from '../db.js';
 import * as backup from '../backup.js';
-import { setTopBar, showBottomNav, escapeHtml, confirmDialog, toast } from '../ui.js';
+import { setTopBar, showBottomNav, escapeHtml, confirmDialog, toast, bulkBarHtml, setupBulkSelection } from '../ui.js';
 import { navigate } from '../router.js';
 
 export async function renderBandList(root) {
@@ -12,19 +12,20 @@ export async function renderBandList(root) {
 
   const bands = await db.getBands();
   root.innerHTML = `
+    ${bands.length ? bulkBarHtml() : ''}
     <div class="list">
       ${
         bands
           .map(
             (b) => `
         <div class="list-row" data-id="${b.id}">
+          <input type="checkbox" class="row-checkbox" data-id="${b.id}" aria-label="Selecionar ${escapeHtml(b.name)}" />
           <div class="row-main">
             <div class="row-title">${escapeHtml(b.name)}</div>
             ${b.notes ? `<div class="row-sub">${escapeHtml(b.notes)}</div>` : ''}
           </div>
           <div class="row-actions">
             <button class="icon-btn export-btn" aria-label="Exportar banda">&darr;</button>
-            <button class="icon-btn delete-btn" aria-label="Excluir banda">&#128465;</button>
           </div>
         </div>`
           )
@@ -38,7 +39,6 @@ export async function renderBandList(root) {
 
   root.querySelectorAll('.list-row').forEach((rowEl) => {
     const id = Number(rowEl.dataset.id);
-    const band = bands.find((b) => b.id === id);
     rowEl.querySelector('.row-main').onclick = () => navigate(`/bands/${id}`);
     rowEl.querySelector('.export-btn').onclick = async (e) => {
       e.stopPropagation();
@@ -46,17 +46,14 @@ export async function renderBandList(root) {
       backup.downloadBackup(data);
       toast('Banda exportada com sucesso');
     };
-    rowEl.querySelector('.delete-btn').onclick = async (e) => {
-      e.stopPropagation();
-      const ok = await confirmDialog(
-        'Excluir banda',
-        `Tem certeza que deseja excluir "${band.name}"? Todos os setlists dessa banda também serão excluídos.`
-      );
-      if (ok) {
-        await db.deleteBand(id);
-        renderBandList(root);
-      }
-    };
+  });
+
+  setupBulkSelection(root, {
+    itemLabel: 'banda',
+    onDeleteSelected: async (ids) => {
+      for (const id of ids) await db.deleteBand(id);
+      renderBandList(root);
+    }
   });
 }
 

@@ -205,6 +205,39 @@ button {
   text-align: center;
 }
 
+/* ---- Bulk selection ---- */
+.bulk-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--surface-variant);
+  flex-wrap: wrap;
+}
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.row-checkbox,
+.checkbox-label input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary);
+  flex-shrink: 0;
+}
+.bulk-bar .btn-danger {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  border-radius: 18px;
+}
+.bulk-bar .btn-danger:disabled {
+  opacity: 0.4;
+}
+
 /* ---- Forms ---- */
 .form {
   display: flex;

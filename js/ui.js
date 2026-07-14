@@ -69,6 +69,62 @@ export function confirmDialog(title, message) {
   });
 }
 
+// Wires up a "select all" checkbox + per-row `.row-checkbox` elements + a
+// `#bulk-delete-btn` inside `root` into a working multi-select delete flow.
+// Expects the markup produced by `bulkBarHtml()` to already be in the DOM.
+export function setupBulkSelection(root, { itemLabel, onDeleteSelected }) {
+  const selectAllCheckbox = root.querySelector('#select-all');
+  const deleteBtn = root.querySelector('#bulk-delete-btn');
+  if (!selectAllCheckbox || !deleteBtn) return;
+
+  const rowCheckboxes = () => Array.from(root.querySelectorAll('.row-checkbox'));
+  const selectedIds = () => rowCheckboxes().filter((cb) => cb.checked).map((cb) => Number(cb.dataset.id));
+
+  function updateDeleteButton() {
+    const count = selectedIds().length;
+    deleteBtn.disabled = count === 0;
+    deleteBtn.textContent = count > 0 ? `Excluir selecionados (${count})` : 'Excluir selecionados';
+  }
+
+  rowCheckboxes().forEach((cb) => {
+    cb.addEventListener('change', () => {
+      selectAllCheckbox.checked = rowCheckboxes().length > 0 && rowCheckboxes().every((c) => c.checked);
+      updateDeleteButton();
+    });
+  });
+
+  selectAllCheckbox.addEventListener('change', () => {
+    rowCheckboxes().forEach((cb) => {
+      cb.checked = selectAllCheckbox.checked;
+    });
+    updateDeleteButton();
+  });
+
+  deleteBtn.addEventListener('click', async () => {
+    const ids = selectedIds();
+    if (ids.length === 0) return;
+    const ok = await confirmDialog(
+      'Excluir selecionados',
+      `Tem certeza que deseja excluir ${ids.length} ${itemLabel}${ids.length > 1 ? 's' : ''} selecionad${ids.length > 1 ? 'os' : 'o'}?`
+    );
+    if (ok) await onDeleteSelected(ids);
+  });
+
+  updateDeleteButton();
+}
+
+export function bulkBarHtml() {
+  return `
+    <div class="bulk-bar">
+      <label class="checkbox-label">
+        <input type="checkbox" id="select-all" />
+        Selecionar todos
+      </label>
+      <button type="button" class="btn-danger" id="bulk-delete-btn" disabled>Excluir selecionados</button>
+    </div>
+  `;
+}
+
 export function toast(message) {
   const t = el(`<div class="toast">${escapeHtml(message)}</div>`);
   document.body.appendChild(t);
