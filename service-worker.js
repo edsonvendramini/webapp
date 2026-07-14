@@ -1,4 +1,4 @@
-const CACHE_NAME = 'setlistmanager-v2';
+const CACHE_NAME = 'setlistmanager-v3';
 const APP_SHELL = [
   './',
   './index.html',
@@ -36,20 +36,21 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Network-first: while online, always fetch the latest app code (and cache
+// it for later), only falling back to the cached copy when offline. This
+// trades a little speed for never getting stuck on a stale cached version —
+// important since this app is still actively updated.
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const network = fetch(event.request)
-        .then((response) => {
-          if (response.ok) {
-            const clone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          }
-          return response;
-        })
-        .catch(() => cached);
-      return cached || network;
-    })
+    fetch(event.request)
+      .then((response) => {
+        if (response.ok) {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return response;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
