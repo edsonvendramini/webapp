@@ -69,9 +69,9 @@ function triggerImport(root) {
     if (!file) return;
     try {
       const json = await backup.readFileAsJson(file);
-      const newBandId = await backup.importBackup(json);
-      const band = await db.getBand(newBandId);
-      toast(`Banda "${band.name}" importada com sucesso`);
+      const bandId = await backup.importBackup(json);
+      const band = await db.getBand(bandId);
+      toast(`Banda "${band.name}" importada/atualizada com sucesso`);
       renderBandList(root);
     } catch (err) {
       toast(`Falha ao importar: ${err.message}`);

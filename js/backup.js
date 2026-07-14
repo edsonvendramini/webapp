@@ -38,24 +38,50 @@ export async function buildBackup(bandId) {
   };
 }
 
+// Upsert semantics: a band/song/setlist already present locally (matched by
+// name — and by interprete+nomeMusica for songs) is overwritten in place;
+// anything not found locally is created new. Nothing that already exists
+// locally but is absent from the backup gets deleted.
 export async function importBackup(backup) {
-  const newBandId = await db.saveBand({ name: backup.band.name, notes: backup.band.notes || null });
+  const existingBands = await db.getBands();
+  const matchedBand = existingBands.find((b) => b.name === backup.band.name);
+  const bandId = await db.saveBand({
+    id: matchedBand ? matchedBand.id : undefined,
+    name: backup.band.name,
+    notes: backup.band.notes || null
+  });
 
+  const existingSongs = await db.getSongs();
   const newSongIdByLocalId = new Map();
   for (const s of backup.songs) {
-    const id = await db.saveSong({ interprete: s.interprete, nomeMusica: s.nomeMusica, bpm: s.bpm });
-    newSongIdByLocalId.set(s.localId, id);
+    const matchedSong = existingSongs.find(
+      (x) => x.nomeMusica === s.nomeMusica && x.interprete === s.interprete
+    );
+    const songId = await db.saveSong({
+      id: matchedSong ? matchedSong.id : undefined,
+      interprete: s.interprete,
+      nomeMusica: s.nomeMusica,
+      bpm: s.bpm
+    });
+    newSongIdByLocalId.set(s.localId, songId);
   }
 
+  const existingSetlists = await db.getSetlistsByBand(bandId);
   for (const sl of backup.setlists) {
-    const newSetlistId = await db.saveSetlist({ bandId: newBandId, name: sl.name, notes: sl.notes || null });
+    const matchedSetlist = existingSetlists.find((x) => x.name === sl.name);
+    const setlistId = await db.saveSetlist({
+      id: matchedSetlist ? matchedSetlist.id : undefined,
+      bandId,
+      name: sl.name,
+      notes: sl.notes || null
+    });
     const orderedSongIds = [...sl.songs]
       .sort((a, b) => a.ordem - b.ordem)
       .map((x) => newSongIdByLocalId.get(x.songLocalId));
-    await db.replaceSetlistSongs(newSetlistId, orderedSongIds);
+    await db.replaceSetlistSongs(setlistId, orderedSongIds);
   }
 
-  return newBandId;
+  return bandId;
 }
 
 export function downloadBackup(backup) {
