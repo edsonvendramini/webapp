@@ -7,7 +7,10 @@ export async function renderBandList(root) {
   showBottomNav(true);
   setTopBar({
     title: 'Bandas',
-    actions: [{ label: '&uarr;', title: 'Importar banda', onClick: () => triggerImport(root) }]
+    actions: [
+      { label: '&#128260;', title: 'Atualizar (sincronizar do GitHub Pages)', onClick: () => triggerUpdate(root) },
+      { label: '&#128228;', title: 'Exportar todas as bandas', onClick: () => triggerExportAll() }
+    ]
   });
 
   const bands = await db.getBands();
@@ -57,24 +60,29 @@ export async function renderBandList(root) {
   });
 }
 
-function triggerImport(root) {
-  const input = document.createElement('input');
-  input.type = 'file';
-  input.accept = 'application/json';
-  input.onchange = async () => {
-    const file = input.files[0];
-    if (!file) return;
-    try {
-      const json = await backup.readFileAsJson(file);
-      const bandId = await backup.importBackup(json);
-      const band = await db.getBand(bandId);
-      toast(`Banda "${band.name}" importada/atualizada com sucesso`);
-      renderBandList(root);
-    } catch (err) {
-      toast(`Falha ao importar: ${err.message}`);
+async function triggerUpdate(root) {
+  try {
+    const remote = await backup.fetchRemoteBandsBackup();
+    const bandIds = await backup.importAllBandsBackup(remote);
+    if (bandIds.length === 0) {
+      toast('Nenhuma banda encontrada em data/bandas.json');
+    } else {
+      toast(`${bandIds.length} banda${bandIds.length === 1 ? '' : 's'} sincronizada${bandIds.length === 1 ? '' : 's'} com sucesso`);
     }
-  };
-  input.click();
+    renderBandList(root);
+  } catch (err) {
+    toast(`Falha ao atualizar: ${err.message}`);
+  }
+}
+
+async function triggerExportAll() {
+  const allBandsBackup = await backup.buildAllBandsBackup();
+  if (allBandsBackup.bands.length === 0) {
+    toast('Nenhuma banda cadastrada para exportar');
+    return;
+  }
+  backup.downloadAllBandsBackup(allBandsBackup);
+  toast('bandas.json gerado — suba esse arquivo em data/bandas.json no repositório');
 }
 
 export async function renderBandEdit(root, params) {

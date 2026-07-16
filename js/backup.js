@@ -1,5 +1,10 @@
 import * as db from './db.js';
 
+// Path (relative to index.html) of the combined multi-band file the
+// "Atualizar" button reads from. Works the same whether the app is hosted
+// at a domain root or under a GitHub Pages project subpath.
+export const REMOTE_BANDS_PATH = 'data/bandas.json';
+
 export async function buildBackup(bandId) {
   const band = await db.getBand(bandId);
   const setlists = await db.getSetlistsByBand(bandId);
@@ -84,6 +89,47 @@ export async function importBackup(backup) {
   return bandId;
 }
 
+export async function buildAllBandsBackup() {
+  const bands = await db.getBands();
+  const bandBackups = await Promise.all(bands.map((b) => buildBackup(b.id)));
+  return { formatVersion: 1, bands: bandBackups };
+}
+
+// Same upsert semantics as importBackup(), applied once per band in the file.
+export async function importAllBandsBackup(allBandsBackup) {
+  const importedBandIds = [];
+  for (const bandBackup of allBandsBackup.bands || []) {
+    importedBandIds.push(await importBackup(bandBackup));
+  }
+  return importedBandIds;
+}
+
+export async function fetchRemoteBandsBackup(path = REMOTE_BANDS_PATH) {
+  let response;
+  try {
+    response = await fetch(path, { cache: 'no-store' });
+  } catch (err) {
+    throw new Error('Não foi possível conectar — verifique sua internet');
+  }
+  if (!response.ok) {
+    throw new Error(`Arquivo ${path} não encontrado (HTTP ${response.status})`);
+  }
+  return response.json();
+}
+
+export function downloadAllBandsBackup(allBandsBackup) {
+  const text = JSON.stringify(allBandsBackup, null, 2);
+  const blob = new Blob([text], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'bandas.json';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
 export function downloadBackup(backup) {
   const text = JSON.stringify(backup, null, 2);
   const blob = new Blob([text], { type: 'application/json' });
@@ -96,19 +142,4 @@ export function downloadBackup(backup) {
   a.click();
   a.remove();
   URL.revokeObjectURL(url);
-}
-
-export function readFileAsJson(file) {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onload = () => {
-      try {
-        resolve(JSON.parse(reader.result));
-      } catch (err) {
-        reject(err);
-      }
-    };
-    reader.onerror = () => reject(reader.error);
-    reader.readAsText(file);
-  });
 }
