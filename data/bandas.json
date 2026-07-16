@@ -2,6 +2,7 @@
     "formatVersion": 1,
     "bands": [
         {
+            "formatVersion": 1,
             "band": {
                 "name": "QuartoVinil"
             },
