@@ -1,815 +1,820 @@
 {
   "formatVersion": 1,
-  "band": {
-    "name": "QuartoVinil",
-    "notes": null
-  },
-  "songs": [
+  "bands": [
     {
-      "localId": 0,
-      "interprete": "Malta",
-      "nomeMusica": "Diz Pra Mim",
-      "bpm": 75
-    },
-    {
-      "localId": 1,
-      "interprete": "Nenhum De Nós",
-      "nomeMusica": "O Astronauta de Mármore",
-      "bpm": 107
-    },
-    {
-      "localId": 2,
-      "interprete": "Pitty",
-      "nomeMusica": "Admirável Chip Novo",
-      "bpm": 135
-    },
-    {
-      "localId": 3,
-      "interprete": "Capital Inicial",
-      "nomeMusica": "Primeiros Erros",
-      "bpm": 120
-    },
-    {
-      "localId": 4,
-      "interprete": "Capital Inicial",
-      "nomeMusica": "Tudo Que Vai",
-      "bpm": 112
-    },
-    {
-      "localId": 5,
-      "interprete": "Capital Inicial",
-      "nomeMusica": "Natasha",
-      "bpm": 149
-    },
-    {
-      "localId": 6,
-      "interprete": "Santana",
-      "nomeMusica": "Smooth",
-      "bpm": 117
-    },
-    {
-      "localId": 7,
-      "interprete": "Detonautas",
-      "nomeMusica": "O Retorno De Saturno",
-      "bpm": 140
-    },
-    {
-      "localId": 8,
-      "interprete": "Plebe Rude",
-      "nomeMusica": "Até Quando Esperar",
-      "bpm": 94
-    },
-    {
-      "localId": 9,
-      "interprete": "U2",
-      "nomeMusica": "One",
-      "bpm": 181
-    },
-    {
-      "localId": 10,
-      "interprete": "Depeche Mode",
-      "nomeMusica": "Enjoy The Silence",
-      "bpm": 112
-    },
-    {
-      "localId": 11,
-      "interprete": "The Goo Goo Dolls",
-      "nomeMusica": "Iris",
-      "bpm": 155
-    },
-    {
-      "localId": 12,
-      "interprete": "Os Paralamas Do Sucesso",
-      "nomeMusica": "Lanterna Dos Afogados",
-      "bpm": 113
-    },
-    {
-      "localId": 13,
-      "interprete": "Lobão",
-      "nomeMusica": "Me Chama",
-      "bpm": 104
-    },
-    {
-      "localId": 14,
-      "interprete": "Capital Inicial",
-      "nomeMusica": "Fogo",
-      "bpm": 84
-    },
-    {
-      "localId": 15,
-      "interprete": "Lulu Santos",
-      "nomeMusica": "Vale De Lágrimas",
-      "bpm": 116
-    },
-    {
-      "localId": 16,
-      "interprete": "Charlie Brown Jr.",
-      "nomeMusica": "Lugar Ao Sol",
-      "bpm": 141
-    },
-    {
-      "localId": 17,
-      "interprete": "Os Paralamas Do Sucesso",
-      "nomeMusica": "Romance Ideal",
-      "bpm": 135
-    },
-    {
-      "localId": 18,
-      "interprete": "Cazuza",
-      "nomeMusica": "O Tempo Não Pára",
-      "bpm": 76
-    },
-    {
-      "localId": 19,
-      "interprete": "Biquini Cavadão",
-      "nomeMusica": "Tédio",
-      "bpm": 74
-    },
-    {
-      "localId": 20,
-      "interprete": "Legião Urbana",
-      "nomeMusica": "Ainda É Cedo",
-      "bpm": 148
-    },
-    {
-      "localId": 21,
-      "interprete": "O Rappa",
-      "nomeMusica": "Pescador De Ilusões",
-      "bpm": 93
-    },
-    {
-      "localId": 22,
-      "interprete": "Lulu Santos",
-      "nomeMusica": "Toda Forma De Amor",
-      "bpm": 137
-    },
-    {
-      "localId": 23,
-      "interprete": "Billy Idol",
-      "nomeMusica": "White Wedding",
-      "bpm": 147
-    },
-    {
-      "localId": 24,
-      "interprete": "Cazuza",
-      "nomeMusica": "Exagerado",
-      "bpm": 136
-    },
-    {
-      "localId": 25,
-      "interprete": "Frejat",
-      "nomeMusica": "Puro Êxtase",
-      "bpm": 121
-    },
-    {
-      "localId": 26,
-      "interprete": "Capital Inicial",
-      "nomeMusica": "À Sua Maneira",
-      "bpm": 110
-    },
-    {
-      "localId": 27,
-      "interprete": "Charlie Brown Jr.",
-      "nomeMusica": "Tudo Que Ela Gosta De Escutar",
-      "bpm": 115
-    },
-    {
-      "localId": 28,
-      "interprete": "Cazuza",
-      "nomeMusica": "O Nosso Amor A Gente Inventa",
-      "bpm": 123
-    },
-    {
-      "localId": 29,
-      "interprete": "Barão Vermelho",
-      "nomeMusica": "Bete Balanço",
-      "bpm": 116
-    },
-    {
-      "localId": 30,
-      "interprete": "Charlie Brown Jr.",
-      "nomeMusica": "Zóio De Lula",
-      "bpm": 152
-    },
-    {
-      "localId": 31,
-      "interprete": "Ira!",
-      "nomeMusica": "Dias De Luta",
-      "bpm": 119
-    },
-    {
-      "localId": 32,
-      "interprete": "Cazuza",
-      "nomeMusica": "Ideologia",
-      "bpm": 132
-    },
-    {
-      "localId": 33,
-      "interprete": "Radiohead",
-      "nomeMusica": "Creep",
-      "bpm": 91
-    },
-    {
-      "localId": 34,
-      "interprete": "Capital Inicial",
-      "nomeMusica": "Fátima",
-      "bpm": 130
-    },
-    {
-      "localId": 35,
-      "interprete": "Barão Vermelho",
-      "nomeMusica": "O Poeta Está Vivo",
-      "bpm": 127
-    },
-    {
-      "localId": 36,
-      "interprete": "Simple Minds",
-      "nomeMusica": "Don't You (Forget About Me)",
-      "bpm": 111
-    },
-    {
-      "localId": 37,
-      "interprete": "Jota Quest",
-      "nomeMusica": "Na Moral",
-      "bpm": 117
-    },
-    {
-      "localId": 38,
-      "interprete": "Detonautas",
-      "nomeMusica": "Olhos Certos",
-      "bpm": 95
-    },
-    {
-      "localId": 39,
-      "interprete": "Barão Vermelho",
-      "nomeMusica": "Meus Bons Amigos",
-      "bpm": 96
-    },
-    {
-      "localId": 40,
-      "interprete": "Morrissey",
-      "nomeMusica": "Suedehead",
-      "bpm": 142
-    },
-    {
-      "localId": 41,
-      "interprete": "Jota Quest",
-      "nomeMusica": "Fácil",
-      "bpm": 101
-    },
-    {
-      "localId": 42,
-      "interprete": "Legião Urbana",
-      "nomeMusica": "Tempo Perdido",
-      "bpm": 186
-    },
-    {
-      "localId": 43,
-      "interprete": "Ira!",
-      "nomeMusica": "Envelheço Na Cidade",
-      "bpm": 117
-    },
-    {
-      "localId": 44,
-      "interprete": "Nenhum De Nós",
-      "nomeMusica": "Camila, Camila",
-      "bpm": 147
-    },
-    {
-      "localId": 45,
-      "interprete": "RPM",
-      "nomeMusica": "Rádio Pirata",
-      "bpm": 152
-    },
-    {
-      "localId": 46,
-      "interprete": "Jota Quest",
-      "nomeMusica": "Dias Melhores",
-      "bpm": 106
-    },
-    {
-      "localId": 47,
-      "interprete": "Os Paralamas Do Sucesso",
-      "nomeMusica": "Vital E Sua Moto",
-      "bpm": 152
-    },
-    {
-      "localId": 48,
-      "interprete": "Os Paralamas Do Sucesso",
-      "nomeMusica": "O Calibre",
-      "bpm": 90
-    },
-    {
-      "localId": 49,
-      "interprete": "Marina Lima",
-      "nomeMusica": "Uma Noite E 1/2",
-      "bpm": 146
-    },
-    {
-      "localId": 50,
-      "interprete": "Jota Quest",
-      "nomeMusica": "Só Hoje",
-      "bpm": 68
-    },
-    {
-      "localId": 51,
-      "interprete": "Intervalo",
-      "nomeMusica": "Intervalo",
-      "bpm": 120
-    }
-  ],
-  "setlists": [
-    {
-      "name": "Repertório",
-      "notes": null,
+      "formatVersion": 1,
+      "band": {
+        "name": "QuartoVinil",
+        "notes": null
+      },
       "songs": [
         {
-          "songLocalId": 0,
-          "ordem": 0
+          "localId": 0,
+          "interprete": "Malta",
+          "nomeMusica": "Diz Pra Mim",
+          "bpm": 75
         },
         {
-          "songLocalId": 1,
-          "ordem": 1
+          "localId": 1,
+          "interprete": "Nenhum De Nós",
+          "nomeMusica": "O Astronauta de Mármore",
+          "bpm": 107
         },
         {
-          "songLocalId": 2,
-          "ordem": 2
+          "localId": 2,
+          "interprete": "Pitty",
+          "nomeMusica": "Admirável Chip Novo",
+          "bpm": 135
         },
         {
-          "songLocalId": 3,
-          "ordem": 3
+          "localId": 3,
+          "interprete": "Capital Inicial",
+          "nomeMusica": "Primeiros Erros",
+          "bpm": 120
         },
         {
-          "songLocalId": 4,
-          "ordem": 4
+          "localId": 4,
+          "interprete": "Capital Inicial",
+          "nomeMusica": "Tudo Que Vai",
+          "bpm": 112
         },
         {
-          "songLocalId": 5,
-          "ordem": 5
+          "localId": 5,
+          "interprete": "Capital Inicial",
+          "nomeMusica": "Natasha",
+          "bpm": 149
         },
         {
-          "songLocalId": 6,
-          "ordem": 6
+          "localId": 6,
+          "interprete": "Santana",
+          "nomeMusica": "Smooth",
+          "bpm": 117
         },
         {
-          "songLocalId": 7,
-          "ordem": 7
+          "localId": 7,
+          "interprete": "Detonautas",
+          "nomeMusica": "O Retorno De Saturno",
+          "bpm": 140
         },
         {
-          "songLocalId": 8,
-          "ordem": 8
+          "localId": 8,
+          "interprete": "Plebe Rude",
+          "nomeMusica": "Até Quando Esperar",
+          "bpm": 94
         },
         {
-          "songLocalId": 9,
-          "ordem": 9
+          "localId": 9,
+          "interprete": "U2",
+          "nomeMusica": "One",
+          "bpm": 181
         },
         {
-          "songLocalId": 10,
-          "ordem": 10
+          "localId": 10,
+          "interprete": "Depeche Mode",
+          "nomeMusica": "Enjoy The Silence",
+          "bpm": 112
         },
         {
-          "songLocalId": 11,
-          "ordem": 11
+          "localId": 11,
+          "interprete": "The Goo Goo Dolls",
+          "nomeMusica": "Iris",
+          "bpm": 155
         },
         {
-          "songLocalId": 12,
-          "ordem": 12
+          "localId": 12,
+          "interprete": "Os Paralamas Do Sucesso",
+          "nomeMusica": "Lanterna Dos Afogados",
+          "bpm": 113
         },
         {
-          "songLocalId": 13,
-          "ordem": 13
+          "localId": 13,
+          "interprete": "Lobão",
+          "nomeMusica": "Me Chama",
+          "bpm": 104
         },
         {
-          "songLocalId": 14,
-          "ordem": 14
+          "localId": 14,
+          "interprete": "Capital Inicial",
+          "nomeMusica": "Fogo",
+          "bpm": 84
         },
         {
-          "songLocalId": 15,
-          "ordem": 15
+          "localId": 15,
+          "interprete": "Lulu Santos",
+          "nomeMusica": "Vale De Lágrimas",
+          "bpm": 116
         },
         {
-          "songLocalId": 16,
-          "ordem": 16
+          "localId": 16,
+          "interprete": "Charlie Brown Jr.",
+          "nomeMusica": "Lugar Ao Sol",
+          "bpm": 141
         },
         {
-          "songLocalId": 17,
-          "ordem": 17
+          "localId": 17,
+          "interprete": "Os Paralamas Do Sucesso",
+          "nomeMusica": "Romance Ideal",
+          "bpm": 135
         },
         {
-          "songLocalId": 18,
-          "ordem": 18
+          "localId": 18,
+          "interprete": "Cazuza",
+          "nomeMusica": "O Tempo Não Pára",
+          "bpm": 76
         },
         {
-          "songLocalId": 19,
-          "ordem": 19
+          "localId": 19,
+          "interprete": "Biquini Cavadão",
+          "nomeMusica": "Tédio",
+          "bpm": 74
         },
         {
-          "songLocalId": 20,
-          "ordem": 20
+          "localId": 20,
+          "interprete": "Legião Urbana",
+          "nomeMusica": "Ainda É Cedo",
+          "bpm": 148
         },
         {
-          "songLocalId": 21,
-          "ordem": 21
+          "localId": 21,
+          "interprete": "O Rappa",
+          "nomeMusica": "Pescador De Ilusões",
+          "bpm": 93
         },
         {
-          "songLocalId": 22,
-          "ordem": 22
+          "localId": 22,
+          "interprete": "Lulu Santos",
+          "nomeMusica": "Toda Forma De Amor",
+          "bpm": 137
         },
         {
-          "songLocalId": 23,
-          "ordem": 23
+          "localId": 23,
+          "interprete": "Billy Idol",
+          "nomeMusica": "White Wedding",
+          "bpm": 147
         },
         {
-          "songLocalId": 24,
-          "ordem": 24
+          "localId": 24,
+          "interprete": "Cazuza",
+          "nomeMusica": "Exagerado",
+          "bpm": 136
         },
         {
-          "songLocalId": 25,
-          "ordem": 25
+          "localId": 25,
+          "interprete": "Frejat",
+          "nomeMusica": "Puro Êxtase",
+          "bpm": 121
         },
         {
-          "songLocalId": 26,
-          "ordem": 26
+          "localId": 26,
+          "interprete": "Capital Inicial",
+          "nomeMusica": "À Sua Maneira",
+          "bpm": 110
         },
         {
-          "songLocalId": 27,
-          "ordem": 27
+          "localId": 27,
+          "interprete": "Charlie Brown Jr.",
+          "nomeMusica": "Tudo Que Ela Gosta De Escutar",
+          "bpm": 115
         },
         {
-          "songLocalId": 28,
-          "ordem": 28
+          "localId": 28,
+          "interprete": "Cazuza",
+          "nomeMusica": "O Nosso Amor A Gente Inventa",
+          "bpm": 123
         },
         {
-          "songLocalId": 29,
-          "ordem": 29
+          "localId": 29,
+          "interprete": "Barão Vermelho",
+          "nomeMusica": "Bete Balanço",
+          "bpm": 116
         },
         {
-          "songLocalId": 30,
-          "ordem": 30
+          "localId": 30,
+          "interprete": "Charlie Brown Jr.",
+          "nomeMusica": "Zóio De Lula",
+          "bpm": 152
         },
         {
-          "songLocalId": 31,
-          "ordem": 31
+          "localId": 31,
+          "interprete": "Ira!",
+          "nomeMusica": "Dias De Luta",
+          "bpm": 119
         },
         {
-          "songLocalId": 32,
-          "ordem": 32
+          "localId": 32,
+          "interprete": "Cazuza",
+          "nomeMusica": "Ideologia",
+          "bpm": 132
         },
         {
-          "songLocalId": 33,
-          "ordem": 33
+          "localId": 33,
+          "interprete": "Radiohead",
+          "nomeMusica": "Creep",
+          "bpm": 91
         },
         {
-          "songLocalId": 34,
-          "ordem": 34
+          "localId": 34,
+          "interprete": "Capital Inicial",
+          "nomeMusica": "Fátima",
+          "bpm": 130
         },
         {
-          "songLocalId": 35,
-          "ordem": 35
+          "localId": 35,
+          "interprete": "Barão Vermelho",
+          "nomeMusica": "O Poeta Está Vivo",
+          "bpm": 127
         },
         {
-          "songLocalId": 36,
-          "ordem": 36
+          "localId": 36,
+          "interprete": "Simple Minds",
+          "nomeMusica": "Don't You (Forget About Me)",
+          "bpm": 111
         },
         {
-          "songLocalId": 37,
-          "ordem": 37
+          "localId": 37,
+          "interprete": "Jota Quest",
+          "nomeMusica": "Na Moral",
+          "bpm": 117
         },
         {
-          "songLocalId": 38,
-          "ordem": 38
+          "localId": 38,
+          "interprete": "Detonautas",
+          "nomeMusica": "Olhos Certos",
+          "bpm": 95
         },
         {
-          "songLocalId": 39,
-          "ordem": 39
+          "localId": 39,
+          "interprete": "Barão Vermelho",
+          "nomeMusica": "Meus Bons Amigos",
+          "bpm": 96
         },
         {
-          "songLocalId": 40,
-          "ordem": 40
+          "localId": 40,
+          "interprete": "Morrissey",
+          "nomeMusica": "Suedehead",
+          "bpm": 142
         },
         {
-          "songLocalId": 41,
-          "ordem": 41
+          "localId": 41,
+          "interprete": "Jota Quest",
+          "nomeMusica": "Fácil",
+          "bpm": 101
         },
         {
-          "songLocalId": 42,
-          "ordem": 42
+          "localId": 42,
+          "interprete": "Legião Urbana",
+          "nomeMusica": "Tempo Perdido",
+          "bpm": 186
         },
         {
-          "songLocalId": 43,
-          "ordem": 43
+          "localId": 43,
+          "interprete": "Ira!",
+          "nomeMusica": "Envelheço Na Cidade",
+          "bpm": 117
         },
         {
-          "songLocalId": 44,
-          "ordem": 44
+          "localId": 44,
+          "interprete": "Nenhum De Nós",
+          "nomeMusica": "Camila, Camila",
+          "bpm": 147
         },
         {
-          "songLocalId": 45,
-          "ordem": 45
+          "localId": 45,
+          "interprete": "RPM",
+          "nomeMusica": "Rádio Pirata",
+          "bpm": 152
         },
         {
-          "songLocalId": 46,
-          "ordem": 46
+          "localId": 46,
+          "interprete": "Jota Quest",
+          "nomeMusica": "Dias Melhores",
+          "bpm": 106
         },
         {
-          "songLocalId": 47,
-          "ordem": 47
+          "localId": 47,
+          "interprete": "Os Paralamas Do Sucesso",
+          "nomeMusica": "Vital E Sua Moto",
+          "bpm": 152
         },
         {
-          "songLocalId": 48,
-          "ordem": 48
+          "localId": 48,
+          "interprete": "Os Paralamas Do Sucesso",
+          "nomeMusica": "O Calibre",
+          "bpm": 90
         },
         {
-          "songLocalId": 49,
-          "ordem": 49
+          "localId": 49,
+          "interprete": "Marina Lima",
+          "nomeMusica": "Uma Noite E 1/2",
+          "bpm": 146
+        },
+        {
+          "localId": 50,
+          "interprete": "Jota Quest",
+          "nomeMusica": "Só Hoje",
+          "bpm": 68
+        },
+        {
+          "localId": 51,
+          "interprete": "Intervalo",
+          "nomeMusica": "Intervalo",
+          "bpm": 120
         }
-      ]
-    },
-    {
-      "name": "SEST - SENAT",
-      "notes": null,
-      "songs": [
-        {
-          "songLocalId": 12,
-          "ordem": 0
-        },
-        {
-          "songLocalId": 13,
-          "ordem": 1
-        },
-        {
-          "songLocalId": 17,
-          "ordem": 2
-        },
-        {
-          "songLocalId": 14,
-          "ordem": 3
-        },
-        {
-          "songLocalId": 38,
-          "ordem": 4
-        },
-        {
-          "songLocalId": 16,
-          "ordem": 5
-        },
-        {
-          "songLocalId": 28,
-          "ordem": 6
-        },
-        {
-          "songLocalId": 18,
-          "ordem": 7
-        },
-        {
-          "songLocalId": 19,
-          "ordem": 8
-        },
-        {
-          "songLocalId": 20,
-          "ordem": 9
-        },
-        {
-          "songLocalId": 21,
-          "ordem": 10
-        },
-        {
-          "songLocalId": 22,
-          "ordem": 11
-        },
-        {
-          "songLocalId": 24,
-          "ordem": 12
-        },
-        {
-          "songLocalId": 25,
-          "ordem": 13
-        },
-        {
-          "songLocalId": 3,
-          "ordem": 14
-        },
-        {
-          "songLocalId": 41,
-          "ordem": 15
-        },
-        {
-          "songLocalId": 2,
-          "ordem": 16
-        },
-        {
-          "songLocalId": 27,
-          "ordem": 17
-        },
-        {
-          "songLocalId": 29,
-          "ordem": 18
-        },
-        {
-          "songLocalId": 30,
-          "ordem": 19
-        },
-        {
-          "songLocalId": 36,
-          "ordem": 20
-        },
-        {
-          "songLocalId": 7,
-          "ordem": 21
-        },
-        {
-          "songLocalId": 40,
-          "ordem": 22
-        },
-        {
-          "songLocalId": 31,
-          "ordem": 23
-        },
-        {
-          "songLocalId": 32,
-          "ordem": 24
-        },
-        {
-          "songLocalId": 8,
-          "ordem": 25
-        },
-        {
-          "songLocalId": 42,
-          "ordem": 26
-        },
-        {
-          "songLocalId": 34,
-          "ordem": 27
-        },
-        {
-          "songLocalId": 50,
-          "ordem": 28
-        },
-        {
-          "songLocalId": 10,
-          "ordem": 29
-        },
-        {
-          "songLocalId": 44,
-          "ordem": 30
-        }
-      ]
-    },
-    {
-      "name": "Quintal do Bigode",
-      "notes": null,
-      "songs": [
-        {
-          "songLocalId": 12,
-          "ordem": 0
-        },
-        {
-          "songLocalId": 13,
-          "ordem": 1
-        },
-        {
-          "songLocalId": 17,
-          "ordem": 2
-        },
-        {
-          "songLocalId": 14,
-          "ordem": 3
-        },
-        {
-          "songLocalId": 16,
-          "ordem": 4
-        },
-        {
-          "songLocalId": 18,
-          "ordem": 5
-        },
-        {
-          "songLocalId": 19,
-          "ordem": 6
-        },
-        {
-          "songLocalId": 20,
-          "ordem": 7
-        },
-        {
-          "songLocalId": 21,
-          "ordem": 8
-        },
-        {
-          "songLocalId": 22,
-          "ordem": 9
-        },
-        {
-          "songLocalId": 23,
-          "ordem": 10
-        },
-        {
-          "songLocalId": 24,
-          "ordem": 11
-        },
-        {
-          "songLocalId": 25,
-          "ordem": 12
-        },
-        {
-          "songLocalId": 3,
-          "ordem": 13
-        },
-        {
-          "songLocalId": 2,
-          "ordem": 14
-        },
-        {
-          "songLocalId": 27,
-          "ordem": 15
-        },
-        {
-          "songLocalId": 28,
-          "ordem": 16
-        },
-        {
-          "songLocalId": 29,
-          "ordem": 17
-        },
-        {
-          "songLocalId": 30,
-          "ordem": 18
-        },
-        {
-          "songLocalId": 51,
-          "ordem": 19
-        },
-        {
-          "songLocalId": 35,
-          "ordem": 20
-        },
-        {
-          "songLocalId": 38,
-          "ordem": 21
-        },
-        {
-          "songLocalId": 34,
-          "ordem": 22
-        },
-        {
-          "songLocalId": 36,
-          "ordem": 23
-        },
-        {
-          "songLocalId": 31,
-          "ordem": 24
-        },
-        {
-          "songLocalId": 8,
-          "ordem": 25
-        },
-        {
-          "songLocalId": 32,
-          "ordem": 26
-        },
-        {
-          "songLocalId": 33,
-          "ordem": 27
-        },
-        {
-          "songLocalId": 48,
-          "ordem": 28
-        },
-        {
-          "songLocalId": 40,
-          "ordem": 29
-        },
-        {
-          "songLocalId": 7,
-          "ordem": 30
-        },
-        {
-          "songLocalId": 41,
-          "ordem": 31
-        },
-        {
-          "songLocalId": 1,
-          "ordem": 32
-        },
-        {
-          "songLocalId": 10,
-          "ordem": 33
-        },
-        {
-          "songLocalId": 42,
-          "ordem": 34
-        },
-        {
-          "songLocalId": 37,
-          "ordem": 35
-        },
-        {
-          "songLocalId": 44,
-          "ordem": 36
-        },
-        {
-          "songLocalId": 45,
-          "ordem": 37
+      ],
+      "setlists": [
+        {
+          "name": "Repertório",
+          "notes": null,
+          "songs": [
+            {
+              "songLocalId": 0,
+              "ordem": 0
+            },
+            {
+              "songLocalId": 1,
+              "ordem": 1
+            },
+            {
+              "songLocalId": 2,
+              "ordem": 2
+            },
+            {
+              "songLocalId": 3,
+              "ordem": 3
+            },
+            {
+              "songLocalId": 4,
+              "ordem": 4
+            },
+            {
+              "songLocalId": 5,
+              "ordem": 5
+            },
+            {
+              "songLocalId": 6,
+              "ordem": 6
+            },
+            {
+              "songLocalId": 7,
+              "ordem": 7
+            },
+            {
+              "songLocalId": 8,
+              "ordem": 8
+            },
+            {
+              "songLocalId": 9,
+              "ordem": 9
+            },
+            {
+              "songLocalId": 10,
+              "ordem": 10
+            },
+            {
+              "songLocalId": 11,
+              "ordem": 11
+            },
+            {
+              "songLocalId": 12,
+              "ordem": 12
+            },
+            {
+              "songLocalId": 13,
+              "ordem": 13
+            },
+            {
+              "songLocalId": 14,
+              "ordem": 14
+            },
+            {
+              "songLocalId": 15,
+              "ordem": 15
+            },
+            {
+              "songLocalId": 16,
+              "ordem": 16
+            },
+            {
+              "songLocalId": 17,
+              "ordem": 17
+            },
+            {
+              "songLocalId": 18,
+              "ordem": 18
+            },
+            {
+              "songLocalId": 19,
+              "ordem": 19
+            },
+            {
+              "songLocalId": 20,
+              "ordem": 20
+            },
+            {
+              "songLocalId": 21,
+              "ordem": 21
+            },
+            {
+              "songLocalId": 22,
+              "ordem": 22
+            },
+            {
+              "songLocalId": 23,
+              "ordem": 23
+            },
+            {
+              "songLocalId": 24,
+              "ordem": 24
+            },
+            {
+              "songLocalId": 25,
+              "ordem": 25
+            },
+            {
+              "songLocalId": 26,
+              "ordem": 26
+            },
+            {
+              "songLocalId": 27,
+              "ordem": 27
+            },
+            {
+              "songLocalId": 28,
+              "ordem": 28
+            },
+            {
+              "songLocalId": 29,
+              "ordem": 29
+            },
+            {
+              "songLocalId": 30,
+              "ordem": 30
+            },
+            {
+              "songLocalId": 31,
+              "ordem": 31
+            },
+            {
+              "songLocalId": 32,
+              "ordem": 32
+            },
+            {
+              "songLocalId": 33,
+              "ordem": 33
+            },
+            {
+              "songLocalId": 34,
+              "ordem": 34
+            },
+            {
+              "songLocalId": 35,
+              "ordem": 35
+            },
+            {
+              "songLocalId": 36,
+              "ordem": 36
+            },
+            {
+              "songLocalId": 37,
+              "ordem": 37
+            },
+            {
+              "songLocalId": 38,
+              "ordem": 38
+            },
+            {
+              "songLocalId": 39,
+              "ordem": 39
+            },
+            {
+              "songLocalId": 40,
+              "ordem": 40
+            },
+            {
+              "songLocalId": 41,
+              "ordem": 41
+            },
+            {
+              "songLocalId": 42,
+              "ordem": 42
+            },
+            {
+              "songLocalId": 43,
+              "ordem": 43
+            },
+            {
+              "songLocalId": 44,
+              "ordem": 44
+            },
+            {
+              "songLocalId": 45,
+              "ordem": 45
+            },
+            {
+              "songLocalId": 46,
+              "ordem": 46
+            },
+            {
+              "songLocalId": 47,
+              "ordem": 47
+            },
+            {
+              "songLocalId": 48,
+              "ordem": 48
+            },
+            {
+              "songLocalId": 49,
+              "ordem": 49
+            }
+          ]
+        },
+        {
+          "name": "SEST - SENAT",
+          "notes": null,
+          "songs": [
+            {
+              "songLocalId": 12,
+              "ordem": 0
+            },
+            {
+              "songLocalId": 13,
+              "ordem": 1
+            },
+            {
+              "songLocalId": 17,
+              "ordem": 2
+            },
+            {
+              "songLocalId": 14,
+              "ordem": 3
+            },
+            {
+              "songLocalId": 38,
+              "ordem": 4
+            },
+            {
+              "songLocalId": 16,
+              "ordem": 5
+            },
+            {
+              "songLocalId": 28,
+              "ordem": 6
+            },
+            {
+              "songLocalId": 18,
+              "ordem": 7
+            },
+            {
+              "songLocalId": 19,
+              "ordem": 8
+            },
+            {
+              "songLocalId": 20,
+              "ordem": 9
+            },
+            {
+              "songLocalId": 21,
+              "ordem": 10
+            },
+            {
+              "songLocalId": 22,
+              "ordem": 11
+            },
+            {
+              "songLocalId": 24,
+              "ordem": 12
+            },
+            {
+              "songLocalId": 25,
+              "ordem": 13
+            },
+            {
+              "songLocalId": 3,
+              "ordem": 14
+            },
+            {
+              "songLocalId": 41,
+              "ordem": 15
+            },
+            {
+              "songLocalId": 2,
+              "ordem": 16
+            },
+            {
+              "songLocalId": 27,
+              "ordem": 17
+            },
+            {
+              "songLocalId": 29,
+              "ordem": 18
+            },
+            {
+              "songLocalId": 30,
+              "ordem": 19
+            },
+            {
+              "songLocalId": 36,
+              "ordem": 20
+            },
+            {
+              "songLocalId": 7,
+              "ordem": 21
+            },
+            {
+              "songLocalId": 40,
+              "ordem": 22
+            },
+            {
+              "songLocalId": 31,
+              "ordem": 23
+            },
+            {
+              "songLocalId": 32,
+              "ordem": 24
+            },
+            {
+              "songLocalId": 8,
+              "ordem": 25
+            },
+            {
+              "songLocalId": 42,
+              "ordem": 26
+            },
+            {
+              "songLocalId": 34,
+              "ordem": 27
+            },
+            {
+              "songLocalId": 50,
+              "ordem": 28
+            },
+            {
+              "songLocalId": 10,
+              "ordem": 29
+            },
+            {
+              "songLocalId": 44,
+              "ordem": 30
+            }
+          ]
+        },
+        {
+          "name": "Quintal do Bigode",
+          "notes": null,
+          "songs": [
+            {
+              "songLocalId": 12,
+              "ordem": 0
+            },
+            {
+              "songLocalId": 13,
+              "ordem": 1
+            },
+            {
+              "songLocalId": 17,
+              "ordem": 2
+            },
+            {
+              "songLocalId": 14,
+              "ordem": 3
+            },
+            {
+              "songLocalId": 16,
+              "ordem": 4
+            },
+            {
+              "songLocalId": 18,
+              "ordem": 5
+            },
+            {
+              "songLocalId": 19,
+              "ordem": 6
+            },
+            {
+              "songLocalId": 20,
+              "ordem": 7
+            },
+            {
+              "songLocalId": 21,
+              "ordem": 8
+            },
+            {
+              "songLocalId": 22,
+              "ordem": 9
+            },
+            {
+              "songLocalId": 23,
+              "ordem": 10
+            },
+            {
+              "songLocalId": 24,
+              "ordem": 11
+            },
+            {
+              "songLocalId": 25,
+              "ordem": 12
+            },
+            {
+              "songLocalId": 3,
+              "ordem": 13
+            },
+            {
+              "songLocalId": 2,
+              "ordem": 14
+            },
+            {
+              "songLocalId": 27,
+              "ordem": 15
+            },
+            {
+              "songLocalId": 28,
+              "ordem": 16
+            },
+            {
+              "songLocalId": 29,
+              "ordem": 17
+            },
+            {
+              "songLocalId": 30,
+              "ordem": 18
+            },
+            {
+              "songLocalId": 51,
+              "ordem": 19
+            },
+            {
+              "songLocalId": 35,
+              "ordem": 20
+            },
+            {
+              "songLocalId": 38,
+              "ordem": 21
+            },
+            {
+              "songLocalId": 34,
+              "ordem": 22
+            },
+            {
+              "songLocalId": 36,
+              "ordem": 23
+            },
+            {
+              "songLocalId": 31,
+              "ordem": 24
+            },
+            {
+              "songLocalId": 8,
+              "ordem": 25
+            },
+            {
+              "songLocalId": 32,
+              "ordem": 26
+            },
+            {
+              "songLocalId": 33,
+              "ordem": 27
+            },
+            {
+              "songLocalId": 48,
+              "ordem": 28
+            },
+            {
+              "songLocalId": 40,
+              "ordem": 29
+            },
+            {
+              "songLocalId": 7,
+              "ordem": 30
+            },
+            {
+              "songLocalId": 41,
+              "ordem": 31
+            },
+            {
+              "songLocalId": 1,
+              "ordem": 32
+            },
+            {
+              "songLocalId": 10,
+              "ordem": 33
+            },
+            {
+              "songLocalId": 42,
+              "ordem": 34
+            },
+            {
+              "songLocalId": 37,
+              "ordem": 35
+            },
+            {
+              "songLocalId": 44,
+              "ordem": 36
+            },
+            {
+              "songLocalId": 45,
+              "ordem": 37
+            }
+          ]
         }
       ]
     }
